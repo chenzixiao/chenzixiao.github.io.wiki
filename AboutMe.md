@@ -1,0 +1,1 @@
+Hi everyone! Now I am a Data Scientist who major in machine learning and deep learning, especially the application of natural language processing in Deloitte Analysis Institute, Shanghai China. I got a bachelor degree in UESTC and used to be a student and research assistant in University of Edinburgh.
